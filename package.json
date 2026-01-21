@@ -9,11 +9,16 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@clerk/nextjs": "^6.36.8",
+    "@supabase/supabase-js": "^2.91.0",
     "clsx": "^2.1.0",
     "framer-motion": "^12.27.1",
     "next": "^15.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "react-dropzone": "^14.3.8",
+    "replicate": "^1.4.0",
+    "svix": "^1.84.1",
     "tailwind-merge": "^2.2.0"
   },
   "devDependencies": {
